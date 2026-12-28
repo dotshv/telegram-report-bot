@@ -33,7 +33,7 @@ from telethon.tl.functions.auth import ResendCodeRequest
 from telethon.tl.functions.help import GetConfigRequest
 from telethon.network import ConnectionTcpMTProxyRandomizedIntermediate
 
-BOT_TOKEN = "8608563773:AAHu6LGJVzbWRIZUbCO_qQJlPGHuu1I5CaI"
+BOT_TOKEN = "7177283454:AAFtIMdZrZCw9QKbfD9Ah_fLQsbF-y-aA9k"
 ADMIN_IDS = [9156503142]
 API_ID = 37254127
 API_HASH = "dfc2b43830c79522ea1cd1695056c057"
